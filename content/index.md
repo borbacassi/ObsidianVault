@@ -1,5 +1,5 @@
 ---
-"title:": Início
+"titulo:": Início
 cssclasses:
   - "[home]"
 ---
